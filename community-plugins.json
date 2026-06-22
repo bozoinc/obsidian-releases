@@ -35047,5 +35047,12 @@
     "author": "Marcus Breiden",
     "description": "Explore note relations, fix dangling links in bulk, and track recent files — all in one sidebar pane. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "mmomm-org/obsidian-orbital"
+  },
+  {
+    "id": "graphforge",
+    "name": "GraphForge",
+    "author": "Bozo (644bo)",
+    "description": "Immersive 3D knowledge graph visualization with physics engines, AI-powered suggestions, analytics, and time travel.",
+    "repo": "bozoinc/graphforge-obsidian"
   }
 ]
